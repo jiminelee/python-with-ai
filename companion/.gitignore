@@ -1,0 +1,35 @@
+# Your settings and keys. Never commit these.
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Tests
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Files the examples create when you run them
+ch07/welcome.txt
+ch07/titles.txt
+ch07/events.json
+ch07/borrowing_summary.txt
+ch07/chat_history.json
+exercises/ch07/reading_log.csv
+exercises/ch07/reminders.txt
+
+exercises/ch09/librarian_chat.json
+
+# Built by the examples; delete to rebuild
+ch15/guide_vectors.json
+exercises/ch15/*.json

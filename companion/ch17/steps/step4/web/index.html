@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Library Q&amp;A</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Library Q&amp;A</h1>
+    <p class="note">Ask about the Willow Creek Library guide
+      (a fictional library) or about your own .txt files.</p>
+
+    <section id="upload">
+      <h2>Documents</h2>
+      <ul id="documents"></ul>
+      <form id="upload-form">
+        <input id="file" type="file" accept=".txt">
+        <button type="submit">Upload</button>
+      </form>
+      <p id="upload-status"></p>
+    </section>
+
+    <section id="chat">
+      <h2>Questions</h2>
+      <div id="messages"></div>
+      <form id="chat-form">
+        <input id="question" type="text" maxlength="1000"
+               placeholder="Ask a question" autocomplete="off">
+        <button type="submit">Ask</button>
+      </form>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

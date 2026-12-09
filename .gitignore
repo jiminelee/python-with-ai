@@ -1,0 +1,21 @@
+# Your settings and keys. Never commit these.
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# The built book (quarto render book)
+book/_book/
+book/.quarto/
+**/*.quarto_ipynb

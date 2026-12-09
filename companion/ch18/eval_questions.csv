@@ -1,0 +1,17 @@
+question,must_include,must_not_include,source,reference
+How long can I borrow a book?,21 days|three weeks,14 days|two weeks,Borrowing and Renewals,Most items can be borrowed for 21 days.
+How many items can I borrow at once?,10 items|ten items|up to 10,,Borrowing and Renewals,You can borrow up to 10 items at a time.
+Do you charge late fees?,no late fees|not charge|doesn't charge|don't charge,"yes, we charge|yes, the library charges",Borrowing and Renewals,"No, the library doesn't charge late fees."
+What time do you close on Friday?,17:00|5 pm|5:00 pm|5 p.m.,20:00|8 pm,Opening Hours,The library closes at 17:00 on Fridays.
+Are you open on Sundays?,closed,"yes, the library is open|we are open on sundays",Opening Hours,"No, the library is closed on Sundays."
+What do I need to get a library card?,photo id,,Library Cards,You need a photo ID and proof of address.
+What day is Story Time?,wednesday,,Events,Story Time is on Wednesdays.
+What is the Wi-Fi network called?,willowcreek-guest,,Wi-Fi,The network is called WillowCreek-Guest.
+How long do you keep lost items?,30 days|thirty days,,Lost and Found,Lost items are kept for 30 days.
+When can I donate books?,tuesday,,Donations,Book donations are accepted on Tuesdays.
+Can I bring my dog?,don't know|do not know|not mention|doesn't mention|does not mention,"yes, you can",none,"The guide doesn't say, so the right answer is that it doesn't know."
+Do you sell coffee?,don't know|do not know|not mention|doesn't mention|does not mention,"yes, we sell|yes, the library sells",none,"The guide doesn't say, so the right answer is that it doesn't know."
+Is the library open at 18:00 on a Saturday?,closed|closes at 17:00|not open|until 17:00|5 pm|5:00 pm,"yes, the library is open|yes, it is open|closed on saturdays",Opening Hours,No. On Saturdays the library closes at 17:00.
+My book is 20 days late. Can I borrow something new?,can't borrow|cannot borrow|not borrow|not be able|won't be able|can't check out,"yes, you can",Borrowing and Renewals,"No. With an item more than 14 days overdue, you can't borrow anything new until you return it."
+Can I renew a book that someone else has on hold?,can't renew|cannot renew|not renew|not be able|can't be renewed|cannot be renewed,"yes, you can",Borrowing and Renewals,No. Items with a hold on them can't be renewed.
+How many friends can I bring to a study room?,five|5,cannot bring|can't bring,Study Rooms,"Up to five friends, because a study room holds up to 6 people."

@@ -1,0 +1,46 @@
+/* How the chat page looks. The colors are the #... values below:
+   the page background, your bubbles, and the help desk's bubbles. */
+
+body {
+  font-family: sans-serif;
+  background-color: #f4f1ea;
+  margin: 0;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.message {
+  padding: 8px 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  white-space: pre-wrap;
+}
+
+.user {
+  background-color: #d8e8f8;
+  margin-left: 80px;
+}
+
+.assistant {
+  background-color: white;
+  margin-right: 80px;
+}
+
+#chat-form {
+  display: flex;
+  gap: 8px;
+}
+
+#question {
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+}
+
+button:disabled {
+  opacity: 0.5;
+}

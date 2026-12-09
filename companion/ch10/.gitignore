@@ -1,0 +1,7 @@
+# Your settings and keys. Never commit these.
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/

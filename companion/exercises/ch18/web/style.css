@@ -1,0 +1,60 @@
+body {
+  font-family: sans-serif;
+  background-color: #f4f1ea;
+  margin: 0;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+section {
+  background-color: white;
+  border-radius: 8px;
+  padding: 8px 16px 16px;
+  margin-bottom: 16px;
+}
+
+.note {
+  color: #555;
+}
+
+.message {
+  padding: 8px 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  white-space: pre-wrap;
+}
+
+.user {
+  background-color: #d8e8f8;
+  margin-left: 80px;
+}
+
+.assistant {
+  background-color: #f4f1ea;
+  margin-right: 80px;
+}
+
+.sources {
+  font-size: 14px;
+  color: #555;
+  margin: -4px 80px 12px 12px;
+}
+
+#chat-form {
+  display: flex;
+  gap: 8px;
+}
+
+#question {
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+}
+
+button:disabled {
+  opacity: 0.5;
+}
